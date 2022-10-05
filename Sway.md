@@ -32,6 +32,10 @@ Create [the file](https://github.com/clearfraction/distribution/issues/20#issuec
 
 `exec_always "wlsunset -l 12.3 -L 45.6"`
 
+#### gnome-keyring
+
+`exec_always "dbus-update-activation-environment DISPLAY XAUTHORITY WAYLAND_DISPLAY && gnome-keyring-daemon --start --components=secrets"`
+
 #### Set the font and theme for GTK applications
 
 ```
