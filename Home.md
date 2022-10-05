@@ -1,3 +1,3 @@
-### Welcome to the CLear Fraction Wiki!
+### Welcome to the Clear Fraction Wiki!
 
 ### Index ➡️
