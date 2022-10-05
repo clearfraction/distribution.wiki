@@ -34,6 +34,7 @@ Create [the file](https://github.com/clearfraction/distribution/issues/20#issuec
 
 #### Set the font and theme for GTK applications
 
+```
 set $gnome-schema org.gnome.desktop.interface
 exec_always {
     gsettings set $gnome-schema gtk-theme 'theme name'
@@ -41,6 +42,7 @@ exec_always {
     gsettings set $gnome-schema cursor-theme 'cursor theme name'
     gsettings set $gnome-schema font-name 'ClearSans 18'
 }
+```
 
 #### Random wallpaper from `~/Pictures/Wallpapers`
 
