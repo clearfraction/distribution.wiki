@@ -1,3 +1,3 @@
-Welcome to the distribution wiki!
+### Welcome to the CLear Fraction Wiki!
 
-Index
+### Index
