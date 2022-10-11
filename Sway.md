@@ -29,6 +29,9 @@ Restart=on-failure
 RestartSec=1
 TimeoutStopSec=10
 ```
+Then enable the systemd service: systemctl --user enable sway.service && systemctl --user daemon-reload. Sway will start after next `tty` login.
+
+
 
 ### Configuration
 
