@@ -5,6 +5,31 @@ sudo swupd 3rd-party bundle-add sway-extras \
 alacritty kitty waybar
 ```
 
+### How to start Sway without session manager (gdm, lightdm, etc)
+
+```
+# /etc/systemd/user/sway.service
+
+[Unit]
+Description=sway - SirCmpwn's Wayland window manager
+Documentation=man:sway(5)
+BindsTo=default.target
+Wants=default.target
+After=default.target
+
+[Install]
+WantedBy=default.target
+
+[Service]
+Type=simple
+EnvironmentFile=-%h/.config/sway/env
+#ExecStartPre=systemctl --user unset-environment WAYLAND_DISPLAY DISPLAY # This line make you able to logout to dm and login into sway again
+ExecStart=dbus-run-session sway
+Restart=on-failure
+RestartSec=1
+TimeoutStopSec=10
+```
+
 ### Configuration
 
 Sway configuration file located in `~/.config/sway/config`.
