@@ -6,6 +6,8 @@ Dbus and systemd services need symlinks to work correctly, 'cause systemd and db
 * [waybar](https://github.com/clearfraction/playerctl)
 * [xdg-desktop-portal-wlr](https://github.com/clearfraction/xdg-desktop-portal-wlr)
 * [mako](https://github.com/clearfraction/mako)
+* [keyd](https://github.com/clearfraction/keyd)
+
 
 ### How to create symlinks
 
@@ -21,4 +23,6 @@ ln -s /opt/3rd-party/bundles/clearfraction/usr/lib/systemd/user/xdg-desktop-port
 
 ln -s /opt/3rd-party/bundles/clearfraction/usr/share/dbus-1/services/fr.emersion.mako.service
  /usr/share/dbus-1/services/fr.emersion.mako.service
+
+ln -s /opt/3rd-party/bundles/clearfraction/usr/lib/systemd/user/keyd.service /usr/lib/systemd/user/keyd.service
 ```
